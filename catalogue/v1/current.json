@@ -1,11 +1,11 @@
 {
   "schemaVersion": 2,
-  "contentSha256": "6370afe3f1bd0a643e450d884fb8457dc9bf61a596a9f4746f48735da71b5b07",
+  "contentSha256": "72d6f9e61d38317ef308f2976c4ef66503050ec68d60f857c0ca6d278f60b18a",
   "payload": {
     "schemaVersion": 2,
     "product": "Chatobby",
-    "generatedAt": "2026-12-29T05:46:39.791Z",
-    "expiresAt": "2027-01-05T05:46:39.791Z",
+    "generatedAt": "2026-12-30T04:26:11.042Z",
+    "expiresAt": "2027-01-06T04:26:11.042Z",
     "runtimeCompatibility": {
       "minimum": "0.5.3",
       "maximumExclusive": "0.5.5"
@@ -12008,6 +12008,6 @@
   "signature": {
     "algorithm": "ed25519",
     "keyId": "catalogue-current",
-    "value": "Q6Icy/MoovB2BlLHLdehLSn1BqFAHiiQQ5m+REeeeSC7HQ7NJAB1INI3/9w+38OVWkgOrX/2Gj+DRfys2RgGDw=="
+    "value": "ngZFh2r3mfdsKYR4sCWXNQVtGHSeccdpsS/BYjERcVHtp6hYNc7eQMMg4bgoWwvUEEy0wkcW4EccPUr6GacuBw=="
   }
 }
